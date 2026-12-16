@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-15_07-20-37",
-  "total_itens": 10436,
+  "timestamp": "2026-12-16_04-44-19",
+  "total_itens": 10497,
   "supermercados": [
     "Bom Jesus Primavera do Leste 🛒",
     "Cordeirao Primavera Leste",
@@ -9412,6 +9412,20 @@
       "updated_at": "2026-12-10 00:40:34"
     },
     {
+      "supermercado": "Supermercado Tuiuiú",
+      "categoria": "Bebidas / Cervejas",
+      "produto_padronizado": "Cerveja Lata 15x Brahma 269ml",
+      "marca": "Brahma",
+      "embalagem": "269ml",
+      "item": "CERVEJA BRAHMA 15X269ML",
+      "valor": 43.35,
+      "data_postagem": "16/12/2026",
+      "link": "https://instagram.fmli1-1.fna.fbcdn.net/v/t39.30808-6/965280076_1852149366918880_8185700714306377344_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzA3OTYxNjg3NTIwOTczNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=pFN29NaBOugQ7kNvwEYx-aY&_nc_oc=AdpLTjyaaZHPDgz82FuAd5YbO9TXqlmGACE0VsMMSsfIUXIOmITFSZq0TRwBcAsOIkk&_nc_zt=23&_nc_ht=instagram.fmli1-1.fna&_nc_gid=-ttY44Hy8R-Z63uxQ9vhuA&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXkDVNFEEzmwjDgRUSliWr6pOxLyytHqdwq3p7TNoVRkQ&oe=6B27DE58",
+      "post_url": "https://www.instagram.com/p/Dg_bnS5uFwB/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
+    },
+    {
       "supermercado": "Mercado Talismã",
       "categoria": "Bebidas / Cervejas",
       "produto_padronizado": "Cerveja Lata 15x Multipack Antarctica 269ml",
@@ -9662,6 +9676,20 @@
       "post_url": "https://www.instagram.com/p/DgtddHbh268/",
       "created_at": "2026-12-10 00:40:34",
       "updated_at": "2026-12-10 00:40:34"
+    },
+    {
+      "supermercado": "Supermercado Tuiuiú",
+      "categoria": "Bebidas / Cervejas",
+      "produto_padronizado": "Cerveja Lata 15x Skol 269ml",
+      "marca": "Skol",
+      "embalagem": "269ml",
+      "item": "CERVEJA SKOL 15X269ML",
+      "valor": 43.35,
+      "data_postagem": "16/12/2026",
+      "link": "https://instagram.fmli1-1.fna.fbcdn.net/v/t39.30808-6/965280076_1852149366918880_8185700714306377344_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzA3OTYxNjg3NTIwOTczNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=pFN29NaBOugQ7kNvwEYx-aY&_nc_oc=AdpLTjyaaZHPDgz82FuAd5YbO9TXqlmGACE0VsMMSsfIUXIOmITFSZq0TRwBcAsOIkk&_nc_zt=23&_nc_ht=instagram.fmli1-1.fna&_nc_gid=-ttY44Hy8R-Z63uxQ9vhuA&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXkDVNFEEzmwjDgRUSliWr6pOxLyytHqdwq3p7TNoVRkQ&oe=6B27DE58",
+      "post_url": "https://www.instagram.com/p/Dg_bnS5uFwB/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Supermercado Tuiuiú",
@@ -13176,6 +13204,20 @@
       "post_url": "https://www.instagram.com/p/DejTL0BnNLr/",
       "created_at": "2026-10-16 14:49:28",
       "updated_at": "2026-10-17 13:33:38"
+    },
+    {
+      "supermercado": "Supermercado Tuiuiú",
+      "categoria": "Bebidas / Refrigerantes",
+      "produto_padronizado": "Guaraná Antarctica 2L",
+      "marca": "Antarctica",
+      "embalagem": "2L",
+      "item": "GUARANÁ 2LT",
+      "valor": 6.99,
+      "data_postagem": "16/12/2026",
+      "link": "https://instagram.fmli1-1.fna.fbcdn.net/v/t39.30808-6/965280076_1852149366918880_8185700714306377344_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzA3OTYxNjg3NTIwOTczNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=pFN29NaBOugQ7kNvwEYx-aY&_nc_oc=AdpLTjyaaZHPDgz82FuAd5YbO9TXqlmGACE0VsMMSsfIUXIOmITFSZq0TRwBcAsOIkk&_nc_zt=23&_nc_ht=instagram.fmli1-1.fna&_nc_gid=-ttY44Hy8R-Z63uxQ9vhuA&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXkDVNFEEzmwjDgRUSliWr6pOxLyytHqdwq3p7TNoVRkQ&oe=6B27DE58",
+      "post_url": "https://www.instagram.com/p/Dg_bnS5uFwB/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Mercado Talismã",
@@ -19511,6 +19553,20 @@
       "produto_padronizado": "Coxa e Sobrecoxa de Frango kg",
       "marca": "",
       "embalagem": "Kg",
+      "item": "Coxa c/ Sobrecoxa de Frango Desossada - Kg",
+      "valor": 8.99,
+      "data_postagem": "15/12/2026",
+      "link": "https://instagram.fbtr1-1.fna.fbcdn.net/v/t51.82787-15/958777735_18204258835391764_6921078078789009280_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjI5MDE5MTQ5ODg5MjMwNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=IDpr3jtmyb0Q7kNvwE0R18h&_nc_oc=Adpi1twyRduzs6XFwDBit_BkyKqaqYAoeVXMA5-EvxjAftlJyauIV23Glc8Y3YS2Nvc&_nc_zt=23&_nc_ht=instagram.fbtr1-1.fna&_nc_gid=q8PD2ywb7LwWAotGXPUnnA&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQVLh2V1umm8M53607le-Us3EPL_49MISnt7Npb5944xww&oe=6B27EEC8",
+      "post_url": "https://www.instagram.com/p/Dg8oHWPF1QQ/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
+    },
+    {
+      "supermercado": "Super Compras Supermercado",
+      "categoria": "Carnes / Aves",
+      "produto_padronizado": "Coxa e Sobrecoxa de Frango kg",
+      "marca": "",
+      "embalagem": "Kg",
       "item": "Coxa com Sobrecoxa de Frango Kg",
       "valor": 9.99,
       "data_postagem": "28/09/2026",
@@ -20414,6 +20470,20 @@
       "post_url": "https://www.instagram.com/p/DgbjDOMhEuX/",
       "created_at": "2026-12-02 07:37:14",
       "updated_at": "2026-12-03 12:22:16"
+    },
+    {
+      "supermercado": "Supermercado Tuiuiú",
+      "categoria": "Carnes / Aves",
+      "produto_padronizado": "Coxinha da Asa de Frango Sadia kg",
+      "marca": "Sadia",
+      "embalagem": "1kg",
+      "item": "COXINHA DA ASA SADIA 1KG R$ 12,99 UN",
+      "valor": 12.99,
+      "data_postagem": "16/12/2026",
+      "link": "https://instagram.fmli1-1.fna.fbcdn.net/v/t39.30808-6/938611547_1852149360252214_3725565641565653144_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzA3OTYxNzAzNDc2ODAwNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=CIKJStwRN7EQ7kNvwG4Q6vV&_nc_oc=AdqFGglFp25ATvHM_8TjqHjQ9WBtKk7Krtj0e7iyDn2oU90Pj2fV3gHGgoG__UsHDC8&_nc_zt=23&_nc_ht=instagram.fmli1-1.fna&_nc_gid=-ttY44Hy8R-Z63uxQ9vhuA&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWUaf0m_S19HE7iBvx0fA4pt70Ufxz00XzNCG_CHe8nhg&oe=6B27FD38",
+      "post_url": "https://www.instagram.com/p/Dg_bnS5uFwB/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Supermercado Bianchi",
@@ -21779,6 +21849,20 @@
       "produto_padronizado": "Empanado de Frango Perdigão 100g",
       "marca": "Perdigão",
       "embalagem": "100g",
+      "item": "EMPANADO DE FRANGO PERDIGÃO 100G R$ 1,59 UND",
+      "valor": 1.59,
+      "data_postagem": "16/12/2026",
+      "link": "https://scontent-sea5-1.cdninstagram.com/v/t39.30808-6/929674256_1465459555674001_7034936344272398890_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzAzNTQ5NzQ4Mzk4MzUyOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTYzOC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=mD2DJCqC9VMQ7kNvwFCSbZR&_nc_oc=AdpVREyXRo-mAZjSXHQBjHS5gNSxNoX67l3cJOtTepz5op4rOpXb2db-k4c1hSLgUJo&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=HkDw7iuyqAIz4U7YLjtjwg&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQVKi4_jRt4RTNHJhBGQUFewoaUUIpxSDqgTTe5prlOcHQ&oe=6B27E9F2",
+      "post_url": "https://www.instagram.com/p/Dg_Rk-hlNqp/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
+    },
+    {
+      "supermercado": "Machadão Atacadista",
+      "categoria": "Carnes / Aves",
+      "produto_padronizado": "Empanado de Frango Perdigão 100g",
+      "marca": "Perdigão",
+      "embalagem": "100g",
       "item": "EMPANADO DE FRANGO PERDIGÃO 100G",
       "valor": 1.69,
       "data_postagem": "22/10/2026",
@@ -22416,6 +22500,20 @@
       "post_url": "https://www.instagram.com/p/DgtddHbh268/",
       "created_at": "2026-12-10 00:40:34",
       "updated_at": "2026-12-10 00:40:34"
+    },
+    {
+      "supermercado": "Supermercado Tuiuiú",
+      "categoria": "Carnes / Aves",
+      "produto_padronizado": "Filé de Peito de Frango Bello kg",
+      "marca": "Bello",
+      "embalagem": "Kg",
+      "item": "FILÉ DE PEITO BELLO KG",
+      "valor": 15.99,
+      "data_postagem": "16/12/2026",
+      "link": "https://instagram.fmli1-1.fna.fbcdn.net/v/t39.30808-6/965280076_1852149366918880_8185700714306377344_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzA3OTYxNjg3NTIwOTczNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=pFN29NaBOugQ7kNvwEYx-aY&_nc_oc=AdpLTjyaaZHPDgz82FuAd5YbO9TXqlmGACE0VsMMSsfIUXIOmITFSZq0TRwBcAsOIkk&_nc_zt=23&_nc_ht=instagram.fmli1-1.fna&_nc_gid=-ttY44Hy8R-Z63uxQ9vhuA&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXkDVNFEEzmwjDgRUSliWr6pOxLyytHqdwq3p7TNoVRkQ&oe=6B27DE58",
+      "post_url": "https://www.instagram.com/p/Dg_bnS5uFwB/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Supermercado Tuiuiú",
@@ -25160,6 +25258,20 @@
       "post_url": "https://www.instagram.com/p/Dekx47QDPwN/",
       "created_at": "2026-10-17 13:33:38",
       "updated_at": "2026-10-18 13:51:30"
+    },
+    {
+      "supermercado": "Supermercado São Pedro",
+      "categoria": "Carnes / Aves",
+      "produto_padronizado": "Meio da Asa de Frango Seara 1kg",
+      "marca": "Seara",
+      "embalagem": "1kg",
+      "item": "MEIO DAS ASAS SEARA 1KG R$ 27,99 UN.",
+      "valor": 27.99,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-bos5-1.cdninstagram.com/v/t51.82787-15/966320803_18207667756382122_6253048651735940826_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzAwMzk4NzU0MDU0NjE3Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=dsNr_ZqMf78Q7kNvwH5ZAph&_nc_oc=Adon8V42XO8hHd2d3byV6fNWzUkDQJlXaG70qz3RF-8sPp-hb906kgLNRwZUtcqjLlw&_nc_zt=23&_nc_ht=scontent-bos5-1.cdninstagram.com&_nc_gid=3QnROGafGMOiNIBITSU0tQ&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQWbN0V3EBhlfMv6yVGMsp2kHW3zXi4Mu4bfsxzmxBIPnA&oe=6B27E143",
+      "post_url": "https://www.instagram.com/p/Dg_KacmmJKB/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Supermercado Bianchi",
@@ -27990,6 +28102,20 @@
       "updated_at": "2026-12-10 00:40:34"
     },
     {
+      "supermercado": "Supermercado Tuiuiú",
+      "categoria": "Carnes / Bovina",
+      "produto_padronizado": "Acém Bovino c/ Osso kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "ACÉM C/OSSO KG",
+      "valor": 21.99,
+      "data_postagem": "16/12/2026",
+      "link": "https://instagram.fmli1-1.fna.fbcdn.net/v/t39.30808-6/964271532_1852149363585547_3243312737819971917_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzA3OTYxNzAxNzkxNzE0NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=LeoZSttupKUQ7kNvwF4evvg&_nc_oc=AdogQnn2PetO2mkthFLqI7kfrmEWaeecqMhtcj5S9HL2_g37QYYQujmW45JA6w3wn2A&_nc_zt=23&_nc_ht=instagram.fmli1-1.fna&_nc_gid=-ttY44Hy8R-Z63uxQ9vhuA&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVqbtpgMGXj7Tnb63s33P-ZTD-o_JjjZ6SX_lvqGiP1nQ&oe=6B27DF54",
+      "post_url": "https://www.instagram.com/p/Dg_bnS5uFwB/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
+    },
+    {
       "supermercado": "Supermercado São Pedro",
       "categoria": "Carnes / Bovina",
       "produto_padronizado": "Acém Bovino c/ Osso kg",
@@ -28184,6 +28310,20 @@
       "post_url": "https://www.instagram.com/p/DgbHVQzGFTL/",
       "created_at": "2026-12-02 07:37:14",
       "updated_at": "2026-12-02 07:37:14"
+    },
+    {
+      "supermercado": "Supermercado São Pedro",
+      "categoria": "Carnes / Bovina",
+      "produto_padronizado": "Acém Bovino c/ Osso kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "ACÉM BOVINO COM OSSO R$ 23,49 KG",
+      "valor": 23.49,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-bos5-1.cdninstagram.com/v/t51.82787-15/966320803_18207667756382122_6253048651735940826_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzAwMzk4NzU0MDU0NjE3Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=dsNr_ZqMf78Q7kNvwH5ZAph&_nc_oc=Adon8V42XO8hHd2d3byV6fNWzUkDQJlXaG70qz3RF-8sPp-hb906kgLNRwZUtcqjLlw&_nc_zt=23&_nc_ht=scontent-bos5-1.cdninstagram.com&_nc_gid=3QnROGafGMOiNIBITSU0tQ&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQWbN0V3EBhlfMv6yVGMsp2kHW3zXi4Mu4bfsxzmxBIPnA&oe=6B27E143",
+      "post_url": "https://www.instagram.com/p/Dg_KacmmJKB/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Supermercado Tuiuiú",
@@ -31686,6 +31826,20 @@
       "updated_at": "2026-12-07 23:38:15"
     },
     {
+      "supermercado": "Supermercado Tuiuiú",
+      "categoria": "Carnes / Bovina",
+      "produto_padronizado": "Carne Moída Bovina kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "CARNE MOÍDA KG",
+      "valor": 26.99,
+      "data_postagem": "16/12/2026",
+      "link": "https://instagram.fmli1-1.fna.fbcdn.net/v/t39.30808-6/964271532_1852149363585547_3243312737819971917_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzA3OTYxNzAxNzkxNzE0NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=LeoZSttupKUQ7kNvwF4evvg&_nc_oc=AdogQnn2PetO2mkthFLqI7kfrmEWaeecqMhtcj5S9HL2_g37QYYQujmW45JA6w3wn2A&_nc_zt=23&_nc_ht=instagram.fmli1-1.fna&_nc_gid=-ttY44Hy8R-Z63uxQ9vhuA&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVqbtpgMGXj7Tnb63s33P-ZTD-o_JjjZ6SX_lvqGiP1nQ&oe=6B27DF54",
+      "post_url": "https://www.instagram.com/p/Dg_bnS5uFwB/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
+    },
+    {
       "supermercado": "SUPERMERCADO PARANAENSE",
       "categoria": "Carnes / Bovina",
       "produto_padronizado": "Carne Moída Bovina kg",
@@ -33784,6 +33938,20 @@
       "post_url": "https://www.instagram.com/p/Dgz4bytjbLJ/",
       "created_at": "2026-12-12 03:08:25",
       "updated_at": "2026-12-12 03:08:25"
+    },
+    {
+      "supermercado": "Machadão Atacadista",
+      "categoria": "Carnes / Bovina",
+      "produto_padronizado": "Costela Bovina Minga Não Informada kg",
+      "marca": "Não Informada",
+      "embalagem": "Kg",
+      "item": "COSTELA BOVINA MINGA/RIPA KG R$ 23,99 KG",
+      "valor": 23.99,
+      "data_postagem": "16/12/2026",
+      "link": "https://scontent-sea5-1.cdninstagram.com/v/t39.30808-6/929674256_1465459555674001_7034936344272398890_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzAzNTQ5NzQ4Mzk4MzUyOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTYzOC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=mD2DJCqC9VMQ7kNvwFCSbZR&_nc_oc=AdpVREyXRo-mAZjSXHQBjHS5gNSxNoX67l3cJOtTepz5op4rOpXb2db-k4c1hSLgUJo&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=HkDw7iuyqAIz4U7YLjtjwg&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQVKi4_jRt4RTNHJhBGQUFewoaUUIpxSDqgTTe5prlOcHQ&oe=6B27E9F2",
+      "post_url": "https://www.instagram.com/p/Dg_Rk-hlNqp/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Machadão Atacadista",
@@ -36241,6 +36409,20 @@
       "produto_padronizado": "Coxão Duro Bovino kg",
       "marca": "",
       "embalagem": "Kg",
+      "item": "COXÃO DURO R$ 44,99 KG",
+      "valor": 44.99,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-bos5-1.cdninstagram.com/v/t51.82787-15/966320803_18207667756382122_6253048651735940826_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzAwMzk4NzU0MDU0NjE3Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=dsNr_ZqMf78Q7kNvwH5ZAph&_nc_oc=Adon8V42XO8hHd2d3byV6fNWzUkDQJlXaG70qz3RF-8sPp-hb906kgLNRwZUtcqjLlw&_nc_zt=23&_nc_ht=scontent-bos5-1.cdninstagram.com&_nc_gid=3QnROGafGMOiNIBITSU0tQ&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQWbN0V3EBhlfMv6yVGMsp2kHW3zXi4Mu4bfsxzmxBIPnA&oe=6B27E143",
+      "post_url": "https://www.instagram.com/p/Dg_KacmmJKB/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
+    },
+    {
+      "supermercado": "Supermercado São Pedro",
+      "categoria": "Carnes / Bovina",
+      "produto_padronizado": "Coxão Duro Bovino kg",
+      "marca": "",
+      "embalagem": "Kg",
       "item": "Coxão Duro Kg",
       "valor": 46.98,
       "data_postagem": "03/11/2026",
@@ -37018,6 +37200,20 @@
       "post_url": "https://www.instagram.com/p/DgbHVQzGFTL/",
       "created_at": "2026-12-02 07:37:14",
       "updated_at": "2026-12-02 07:37:14"
+    },
+    {
+      "supermercado": "Supermercado São Pedro",
+      "categoria": "Carnes / Bovina",
+      "produto_padronizado": "Coxão Mole Bovino kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "COXÃO MOLE R$ 48,99 KG",
+      "valor": 48.99,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-bos5-1.cdninstagram.com/v/t51.82787-15/966320803_18207667756382122_6253048651735940826_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzAwMzk4NzU0MDU0NjE3Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=dsNr_ZqMf78Q7kNvwH5ZAph&_nc_oc=Adon8V42XO8hHd2d3byV6fNWzUkDQJlXaG70qz3RF-8sPp-hb906kgLNRwZUtcqjLlw&_nc_zt=23&_nc_ht=scontent-bos5-1.cdninstagram.com&_nc_gid=3QnROGafGMOiNIBITSU0tQ&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQWbN0V3EBhlfMv6yVGMsp2kHW3zXi4Mu4bfsxzmxBIPnA&oe=6B27E143",
+      "post_url": "https://www.instagram.com/p/Dg_KacmmJKB/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Supermercado São Pedro",
@@ -37956,6 +38152,20 @@
       "post_url": "https://www.instagram.com/p/DgujsiuG87a/",
       "created_at": "2026-12-10 00:40:34",
       "updated_at": "2026-12-10 00:40:34"
+    },
+    {
+      "supermercado": "Supermercado Tuiuiú",
+      "categoria": "Carnes / Bovina",
+      "produto_padronizado": "Filé de Agulha Kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "FILÉ DE AGULHA KG",
+      "valor": 29.99,
+      "data_postagem": "16/12/2026",
+      "link": "https://instagram.fmli1-1.fna.fbcdn.net/v/t39.30808-6/964271532_1852149363585547_3243312737819971917_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzA3OTYxNzAxNzkxNzE0NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=LeoZSttupKUQ7kNvwF4evvg&_nc_oc=AdogQnn2PetO2mkthFLqI7kfrmEWaeecqMhtcj5S9HL2_g37QYYQujmW45JA6w3wn2A&_nc_zt=23&_nc_ht=instagram.fmli1-1.fna&_nc_gid=-ttY44Hy8R-Z63uxQ9vhuA&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVqbtpgMGXj7Tnb63s33P-ZTD-o_JjjZ6SX_lvqGiP1nQ&oe=6B27DF54",
+      "post_url": "https://www.instagram.com/p/Dg_bnS5uFwB/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Supermercado Tuiuiú",
@@ -42289,6 +42499,20 @@
       "produto_padronizado": "Músculo Bovino c/ Osso kg",
       "marca": "",
       "embalagem": "Kg",
+      "item": "MÚSCULO C/OSSO KG",
+      "valor": 19.99,
+      "data_postagem": "16/12/2026",
+      "link": "https://instagram.fmli1-1.fna.fbcdn.net/v/t39.30808-6/964271532_1852149363585547_3243312737819971917_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzA3OTYxNzAxNzkxNzE0NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=LeoZSttupKUQ7kNvwF4evvg&_nc_oc=AdogQnn2PetO2mkthFLqI7kfrmEWaeecqMhtcj5S9HL2_g37QYYQujmW45JA6w3wn2A&_nc_zt=23&_nc_ht=instagram.fmli1-1.fna&_nc_gid=-ttY44Hy8R-Z63uxQ9vhuA&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVqbtpgMGXj7Tnb63s33P-ZTD-o_JjjZ6SX_lvqGiP1nQ&oe=6B27DF54",
+      "post_url": "https://www.instagram.com/p/Dg_bnS5uFwB/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
+    },
+    {
+      "supermercado": "Supermercado Tuiuiú",
+      "categoria": "Carnes / Bovina",
+      "produto_padronizado": "Músculo Bovino c/ Osso kg",
+      "marca": "",
+      "embalagem": "Kg",
       "item": "MUSCULO C/OSSO KG 20,99",
       "valor": 20.99,
       "data_postagem": "21/10/2026",
@@ -42380,6 +42604,20 @@
       "post_url": "https://www.instagram.com/p/DgbHVQzGFTL/",
       "created_at": "2026-12-02 07:37:14",
       "updated_at": "2026-12-02 07:37:14"
+    },
+    {
+      "supermercado": "Supermercado São Pedro",
+      "categoria": "Carnes / Bovina",
+      "produto_padronizado": "Músculo Bovino c/ Osso kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "MÚSCULO COM OSSO R$ 24,49 KG",
+      "valor": 24.49,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-bos5-1.cdninstagram.com/v/t51.82787-15/966320803_18207667756382122_6253048651735940826_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzAwMzk4NzU0MDU0NjE3Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=dsNr_ZqMf78Q7kNvwH5ZAph&_nc_oc=Adon8V42XO8hHd2d3byV6fNWzUkDQJlXaG70qz3RF-8sPp-hb906kgLNRwZUtcqjLlw&_nc_zt=23&_nc_ht=scontent-bos5-1.cdninstagram.com&_nc_gid=3QnROGafGMOiNIBITSU0tQ&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQWbN0V3EBhlfMv6yVGMsp2kHW3zXi4Mu4bfsxzmxBIPnA&oe=6B27E143",
+      "post_url": "https://www.instagram.com/p/Dg_KacmmJKB/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Supermercado São Pedro",
@@ -43320,6 +43558,20 @@
       "updated_at": "2026-12-02 07:37:14"
     },
     {
+      "supermercado": "Supermercado São Pedro",
+      "categoria": "Carnes / Bovina",
+      "produto_padronizado": "Paleta Bovina kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "PALETA BOVINA COM OSSO R$ 25,49 KG",
+      "valor": 25.49,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-bos5-1.cdninstagram.com/v/t51.82787-15/966320803_18207667756382122_6253048651735940826_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzAwMzk4NzU0MDU0NjE3Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=dsNr_ZqMf78Q7kNvwH5ZAph&_nc_oc=Adon8V42XO8hHd2d3byV6fNWzUkDQJlXaG70qz3RF-8sPp-hb906kgLNRwZUtcqjLlw&_nc_zt=23&_nc_ht=scontent-bos5-1.cdninstagram.com&_nc_gid=3QnROGafGMOiNIBITSU0tQ&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQWbN0V3EBhlfMv6yVGMsp2kHW3zXi4Mu4bfsxzmxBIPnA&oe=6B27E143",
+      "post_url": "https://www.instagram.com/p/Dg_KacmmJKB/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
+    },
+    {
       "supermercado": "Supermercado Tuiuiú",
       "categoria": "Carnes / Bovina",
       "produto_padronizado": "Paleta Bovina kg",
@@ -43488,6 +43740,20 @@
       "updated_at": "2026-12-10 00:40:34"
     },
     {
+      "supermercado": "Supermercado Tuiuiú",
+      "categoria": "Carnes / Bovina",
+      "produto_padronizado": "Paleta Bovina kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "PALETA C/OSSO KG",
+      "valor": 26.99,
+      "data_postagem": "16/12/2026",
+      "link": "https://instagram.fmli1-1.fna.fbcdn.net/v/t39.30808-6/964271532_1852149363585547_3243312737819971917_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzA3OTYxNzAxNzkxNzE0NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=LeoZSttupKUQ7kNvwF4evvg&_nc_oc=AdogQnn2PetO2mkthFLqI7kfrmEWaeecqMhtcj5S9HL2_g37QYYQujmW45JA6w3wn2A&_nc_zt=23&_nc_ht=instagram.fmli1-1.fna&_nc_gid=-ttY44Hy8R-Z63uxQ9vhuA&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVqbtpgMGXj7Tnb63s33P-ZTD-o_JjjZ6SX_lvqGiP1nQ&oe=6B27DF54",
+      "post_url": "https://www.instagram.com/p/Dg_bnS5uFwB/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
+    },
+    {
       "supermercado": "Supermercado São Pedro",
       "categoria": "Carnes / Bovina",
       "produto_padronizado": "Paleta Bovina kg",
@@ -43570,6 +43836,20 @@
       "post_url": "https://www.instagram.com/p/DeMMXuHjL_Q/",
       "created_at": "2026-10-07 17:28:53",
       "updated_at": "2026-10-08 17:28:07"
+    },
+    {
+      "supermercado": "Supermercado São Pedro",
+      "categoria": "Carnes / Bovina",
+      "produto_padronizado": "Paleta Bovina kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "PALETA SETE R$ 33,99 KG",
+      "valor": 33.99,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-bos5-1.cdninstagram.com/v/t51.82787-15/966320803_18207667756382122_6253048651735940826_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzAwMzk4NzU0MDU0NjE3Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=dsNr_ZqMf78Q7kNvwH5ZAph&_nc_oc=Adon8V42XO8hHd2d3byV6fNWzUkDQJlXaG70qz3RF-8sPp-hb906kgLNRwZUtcqjLlw&_nc_zt=23&_nc_ht=scontent-bos5-1.cdninstagram.com&_nc_gid=3QnROGafGMOiNIBITSU0tQ&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQWbN0V3EBhlfMv6yVGMsp2kHW3zXi4Mu4bfsxzmxBIPnA&oe=6B27E143",
+      "post_url": "https://www.instagram.com/p/Dg_KacmmJKB/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Supermercado Tuiuiú",
@@ -44382,6 +44662,20 @@
       "post_url": "https://www.instagram.com/p/Dgn_QWMGAGC/",
       "created_at": "2026-12-07 23:38:15",
       "updated_at": "2026-12-07 23:38:15"
+    },
+    {
+      "supermercado": "Supermercado São Pedro",
+      "categoria": "Carnes / Bovina",
+      "produto_padronizado": "Patinho Bovino kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "PATINHO BOVINO R$ 46,99 KG",
+      "valor": 46.99,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-bos5-1.cdninstagram.com/v/t51.82787-15/966320803_18207667756382122_6253048651735940826_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzAwMzk4NzU0MDU0NjE3Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=dsNr_ZqMf78Q7kNvwH5ZAph&_nc_oc=Adon8V42XO8hHd2d3byV6fNWzUkDQJlXaG70qz3RF-8sPp-hb906kgLNRwZUtcqjLlw&_nc_zt=23&_nc_ht=scontent-bos5-1.cdninstagram.com&_nc_gid=3QnROGafGMOiNIBITSU0tQ&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQWbN0V3EBhlfMv6yVGMsp2kHW3zXi4Mu4bfsxzmxBIPnA&oe=6B27E143",
+      "post_url": "https://www.instagram.com/p/Dg_KacmmJKB/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Supermercado São Pedro",
@@ -46262,6 +46556,20 @@
     {
       "supermercado": "Supermercado Tuiuiú",
       "categoria": "Carnes / Bovina",
+      "produto_padronizado": "Ponta de Peito com Osso Kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "PONTA DE PEITO C/OSSO KG R$ 27,99 KG",
+      "valor": 27.99,
+      "data_postagem": "16/12/2026",
+      "link": "https://instagram.fmli1-1.fna.fbcdn.net/v/t39.30808-6/938611547_1852149360252214_3725565641565653144_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzA3OTYxNzAzNDc2ODAwNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=CIKJStwRN7EQ7kNvwG4Q6vV&_nc_oc=AdqFGglFp25ATvHM_8TjqHjQ9WBtKk7Krtj0e7iyDn2oU90Pj2fV3gHGgoG__UsHDC8&_nc_zt=23&_nc_ht=instagram.fmli1-1.fna&_nc_gid=-ttY44Hy8R-Z63uxQ9vhuA&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWUaf0m_S19HE7iBvx0fA4pt70Ufxz00XzNCG_CHe8nhg&oe=6B27FD38",
+      "post_url": "https://www.instagram.com/p/Dg_bnS5uFwB/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
+    },
+    {
+      "supermercado": "Supermercado Tuiuiú",
+      "categoria": "Carnes / Bovina",
       "produto_padronizado": "Rabada Bovina",
       "marca": "",
       "embalagem": "",
@@ -46832,6 +47140,34 @@
       "post_url": "https://www.instagram.com/p/Dg7jA7uIO8Z/",
       "created_at": "2026-12-15 07:20:36",
       "updated_at": "2026-12-15 07:20:36"
+    },
+    {
+      "supermercado": "Machadão Atacadista",
+      "categoria": "Carnes / Peixes",
+      "produto_padronizado": "Bacalhau Ling Salgado 7kg",
+      "marca": "",
+      "embalagem": "7kg",
+      "item": "BACALHAU LING SALGADO 4/7 KG",
+      "valor": 129.9,
+      "data_postagem": "16/12/2026",
+      "link": "https://scontent-dfw5-1.cdninstagram.com/v/t39.30808-6/938918128_1465433382343285_4967164690949235876_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzAzMzAzMDc4ODA3MDE2NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTYzOC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=Zo4gEc-Peb8Q7kNvwHakjku&_nc_oc=Ado9b_1ZWCpvIxvgAk3r57-LaJVgg7mS_4dIPQ_KL3SZT-GUvuHO4-QZWGVA53CiX4A&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&_nc_gid=0MDiTxU8VI82429Sh-pYFQ&_nc_ss=70789&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQW7d6Jst7RAi3LUOQ5mphpZwDpKMqqzO4bXBLERaeB5Ag&oe=6B27CE64",
+      "post_url": "https://www.instagram.com/p/Dg_RBFPDDsU/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
+    },
+    {
+      "supermercado": "Machadão Atacadista",
+      "categoria": "Carnes / Peixes",
+      "produto_padronizado": "Banda de Tambatinga Resfriada Congelada Kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "BANDA DE TAMBATINGA RESFRIADA/CONGELADA KG",
+      "valor": 32.9,
+      "data_postagem": "16/12/2026",
+      "link": "https://scontent-dfw5-1.cdninstagram.com/v/t39.30808-6/938918128_1465433382343285_4967164690949235876_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzAzMzAzMDc4ODA3MDE2NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTYzOC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=Zo4gEc-Peb8Q7kNvwHakjku&_nc_oc=Ado9b_1ZWCpvIxvgAk3r57-LaJVgg7mS_4dIPQ_KL3SZT-GUvuHO4-QZWGVA53CiX4A&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&_nc_gid=0MDiTxU8VI82429Sh-pYFQ&_nc_ss=70789&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQW7d6Jst7RAi3LUOQ5mphpZwDpKMqqzO4bXBLERaeB5Ag&oe=6B27CE64",
+      "post_url": "https://www.instagram.com/p/Dg_RBFPDDsU/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Machadão Atacadista",
@@ -47424,6 +47760,20 @@
     {
       "supermercado": "Machadão Atacadista",
       "categoria": "Carnes / Peixes",
+      "produto_padronizado": "Filé de Salmão Pedaços Congelado Costa Sul 125g",
+      "marca": "Costa Sul",
+      "embalagem": "125g",
+      "item": "FILÉ DE SALMÃO COSTA SUL PEDAÇOS CONGELADO 125G",
+      "valor": 14.99,
+      "data_postagem": "16/12/2026",
+      "link": "https://scontent-dfw5-1.cdninstagram.com/v/t39.30808-6/938918128_1465433382343285_4967164690949235876_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzAzMzAzMDc4ODA3MDE2NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTYzOC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=Zo4gEc-Peb8Q7kNvwHakjku&_nc_oc=Ado9b_1ZWCpvIxvgAk3r57-LaJVgg7mS_4dIPQ_KL3SZT-GUvuHO4-QZWGVA53CiX4A&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&_nc_gid=0MDiTxU8VI82429Sh-pYFQ&_nc_ss=70789&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQW7d6Jst7RAi3LUOQ5mphpZwDpKMqqzO4bXBLERaeB5Ag&oe=6B27CE64",
+      "post_url": "https://www.instagram.com/p/Dg_RBFPDDsU/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
+    },
+    {
+      "supermercado": "Machadão Atacadista",
+      "categoria": "Carnes / Peixes",
       "produto_padronizado": "Filé de Tambatinga Gran Fish 400g",
       "marca": "Gran Fish",
       "embalagem": "400g",
@@ -47746,6 +48096,20 @@
     {
       "supermercado": "Machadão Atacadista",
       "categoria": "Carnes / Peixes",
+      "produto_padronizado": "Filé de Tilápia Congelado Saciatta 800g",
+      "marca": "Saciatta",
+      "embalagem": "800g",
+      "item": "FILÉ DE TILÁPIA SACIATTA CONGELADO 800G",
+      "valor": 39.9,
+      "data_postagem": "16/12/2026",
+      "link": "https://scontent-dfw5-1.cdninstagram.com/v/t39.30808-6/938918128_1465433382343285_4967164690949235876_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzAzMzAzMDc4ODA3MDE2NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTYzOC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=Zo4gEc-Peb8Q7kNvwHakjku&_nc_oc=Ado9b_1ZWCpvIxvgAk3r57-LaJVgg7mS_4dIPQ_KL3SZT-GUvuHO4-QZWGVA53CiX4A&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&_nc_gid=0MDiTxU8VI82429Sh-pYFQ&_nc_ss=70789&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQW7d6Jst7RAi3LUOQ5mphpZwDpKMqqzO4bXBLERaeB5Ag&oe=6B27CE64",
+      "post_url": "https://www.instagram.com/p/Dg_RBFPDDsU/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
+    },
+    {
+      "supermercado": "Machadão Atacadista",
+      "categoria": "Carnes / Peixes",
       "produto_padronizado": "Filé de Tilápia Iglu 800g",
       "marca": "Iglu",
       "embalagem": "800g",
@@ -48036,6 +48400,20 @@
       "post_url": "https://www.instagram.com/p/DgbHVQzGFTL/",
       "created_at": "2026-12-02 07:37:14",
       "updated_at": "2026-12-02 07:37:14"
+    },
+    {
+      "supermercado": "Supermercado São Pedro",
+      "categoria": "Carnes / Peixes",
+      "produto_padronizado": "Filé de Tilápia Seara 600g",
+      "marca": "Seara",
+      "embalagem": "600g",
+      "item": "FILÉ DE TILÁPIA SEARA 600G R$ 31,99 UN.",
+      "valor": 31.99,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-bos5-1.cdninstagram.com/v/t51.82787-15/966320803_18207667756382122_6253048651735940826_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzAwMzk4NzU0MDU0NjE3Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=dsNr_ZqMf78Q7kNvwH5ZAph&_nc_oc=Adon8V42XO8hHd2d3byV6fNWzUkDQJlXaG70qz3RF-8sPp-hb906kgLNRwZUtcqjLlw&_nc_zt=23&_nc_ht=scontent-bos5-1.cdninstagram.com&_nc_gid=3QnROGafGMOiNIBITSU0tQ&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQWbN0V3EBhlfMv6yVGMsp2kHW3zXi4Mu4bfsxzmxBIPnA&oe=6B27E143",
+      "post_url": "https://www.instagram.com/p/Dg_KacmmJKB/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Supermercado Bianchi",
@@ -48470,6 +48848,20 @@
       "post_url": "https://www.instagram.com/p/DfCSTgKDoec/",
       "created_at": "2026-10-28 16:48:36",
       "updated_at": "2026-10-29 16:53:22"
+    },
+    {
+      "supermercado": "Supermercado Tuiuiú",
+      "categoria": "Carnes / Peixes",
+      "produto_padronizado": "Peixe Pintado Sem Cabeça Desconhecida Kg",
+      "marca": "Desconhecida",
+      "embalagem": "Kg",
+      "item": "PEIXE PINTADO S/CABEÇA KG",
+      "valor": 39.99,
+      "data_postagem": "16/12/2026",
+      "link": "https://instagram.fmli1-1.fna.fbcdn.net/v/t39.30808-6/965280076_1852149366918880_8185700714306377344_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzA3OTYxNjg3NTIwOTczNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=pFN29NaBOugQ7kNvwEYx-aY&_nc_oc=AdpLTjyaaZHPDgz82FuAd5YbO9TXqlmGACE0VsMMSsfIUXIOmITFSZq0TRwBcAsOIkk&_nc_zt=23&_nc_ht=instagram.fmli1-1.fna&_nc_gid=-ttY44Hy8R-Z63uxQ9vhuA&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXkDVNFEEzmwjDgRUSliWr6pOxLyytHqdwq3p7TNoVRkQ&oe=6B27DE58",
+      "post_url": "https://www.instagram.com/p/Dg_bnS5uFwB/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Supermercado Tuiuiú",
@@ -48948,6 +49340,20 @@
       "updated_at": null
     },
     {
+      "supermercado": "Machadão Atacadista",
+      "categoria": "Carnes / Peixes",
+      "produto_padronizado": "Tambatinga Gran Fish Eviscerada Sem Escama Kg",
+      "marca": "Gran Fish",
+      "embalagem": "Kg",
+      "item": "TAMBATINGA GRAN FISH EVISCERADA S/ESCAMA KG",
+      "valor": 22.9,
+      "data_postagem": "16/12/2026",
+      "link": "https://scontent-dfw5-1.cdninstagram.com/v/t39.30808-6/938918128_1465433382343285_4967164690949235876_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzAzMzAzMDc4ODA3MDE2NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTYzOC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=Zo4gEc-Peb8Q7kNvwHakjku&_nc_oc=Ado9b_1ZWCpvIxvgAk3r57-LaJVgg7mS_4dIPQ_KL3SZT-GUvuHO4-QZWGVA53CiX4A&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&_nc_gid=0MDiTxU8VI82429Sh-pYFQ&_nc_ss=70789&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQW7d6Jst7RAi3LUOQ5mphpZwDpKMqqzO4bXBLERaeB5Ag&oe=6B27CE64",
+      "post_url": "https://www.instagram.com/p/Dg_RBFPDDsU/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
+    },
+    {
       "supermercado": "Bom Jesus Primavera do Leste 🛒",
       "categoria": "Carnes / Peixes",
       "produto_padronizado": "Tambatinga Sem Escama Delicious Fish",
@@ -49212,6 +49618,20 @@
       "post_url": "https://www.instagram.com/p/Dfr2bEzxupd/",
       "created_at": "2026-11-13 17:36:04",
       "updated_at": "2026-11-13 17:36:04"
+    },
+    {
+      "supermercado": "Machadão Atacadista",
+      "categoria": "Carnes / Peixes",
+      "produto_padronizado": "Ventrecha de Tambatinga Resfriada Congelada Kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "VENTRECHA DE TAMBATINGA RESFRIADA/CONGELADA KG",
+      "valor": 29.9,
+      "data_postagem": "16/12/2026",
+      "link": "https://scontent-dfw5-1.cdninstagram.com/v/t39.30808-6/938918128_1465433382343285_4967164690949235876_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzAzMzAzMDc4ODA3MDE2NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTYzOC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=Zo4gEc-Peb8Q7kNvwHakjku&_nc_oc=Ado9b_1ZWCpvIxvgAk3r57-LaJVgg7mS_4dIPQ_KL3SZT-GUvuHO4-QZWGVA53CiX4A&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&_nc_gid=0MDiTxU8VI82429Sh-pYFQ&_nc_ss=70789&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQW7d6Jst7RAi3LUOQ5mphpZwDpKMqqzO4bXBLERaeB5Ag&oe=6B27CE64",
+      "post_url": "https://www.instagram.com/p/Dg_RBFPDDsU/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Machadão Atacadista",
@@ -50124,6 +50544,20 @@
       "updated_at": "2026-12-02 07:37:14"
     },
     {
+      "supermercado": "Supermercado São Pedro",
+      "categoria": "Carnes / Suína e Embutidos",
+      "produto_padronizado": "Bisteca Mineira Suína Kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "BISTECA MINEIRA R$ 33,99 KG",
+      "valor": 33.99,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-bos5-1.cdninstagram.com/v/t51.82787-15/966320803_18207667756382122_6253048651735940826_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzAwMzk4NzU0MDU0NjE3Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=dsNr_ZqMf78Q7kNvwH5ZAph&_nc_oc=Adon8V42XO8hHd2d3byV6fNWzUkDQJlXaG70qz3RF-8sPp-hb906kgLNRwZUtcqjLlw&_nc_zt=23&_nc_ht=scontent-bos5-1.cdninstagram.com&_nc_gid=3QnROGafGMOiNIBITSU0tQ&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQWbN0V3EBhlfMv6yVGMsp2kHW3zXi4Mu4bfsxzmxBIPnA&oe=6B27E143",
+      "post_url": "https://www.instagram.com/p/Dg_KacmmJKB/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
+    },
+    {
       "supermercado": "Bom Jesus Primavera do Leste 🛒",
       "categoria": "Carnes / Suína e Embutidos",
       "produto_padronizado": "Bisteca Suína Excelência kg",
@@ -50962,6 +51396,20 @@
       "post_url": "https://www.instagram.com/p/Dgv3InRFlwv/",
       "created_at": "2026-12-10 00:40:34",
       "updated_at": "2026-12-11 03:07:19"
+    },
+    {
+      "supermercado": "Supermercado Tuiuiú",
+      "categoria": "Carnes / Suína e Embutidos",
+      "produto_padronizado": "Bisteca Suína kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "BISTECA SUÍNA KG R$ 14,99 KG",
+      "valor": 14.99,
+      "data_postagem": "16/12/2026",
+      "link": "https://instagram.fmli1-1.fna.fbcdn.net/v/t39.30808-6/938611547_1852149360252214_3725565641565653144_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzA3OTYxNzAzNDc2ODAwNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=CIKJStwRN7EQ7kNvwG4Q6vV&_nc_oc=AdqFGglFp25ATvHM_8TjqHjQ9WBtKk7Krtj0e7iyDn2oU90Pj2fV3gHGgoG__UsHDC8&_nc_zt=23&_nc_ht=instagram.fmli1-1.fna&_nc_gid=-ttY44Hy8R-Z63uxQ9vhuA&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWUaf0m_S19HE7iBvx0fA4pt70Ufxz00XzNCG_CHe8nhg&oe=6B27FD38",
+      "post_url": "https://www.instagram.com/p/Dg_bnS5uFwB/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "SUPERMERCADO PARANAENSE",
@@ -55903,7 +56351,7 @@
       "link": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/958777735_18204258835391764_6921078078789009280_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjI5MDE5MTQ5ODg5MjMwNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=IDpr3jtmyb0Q7kNvwFPKT6w&_nc_oc=AdoryqCbiJ-M225A31FQTIpIUif5c9SkPTrOg_su74yKIpoWR9tpyJOYksVlKmAYRlg&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&_nc_gid=8-Clr0xllNLPsuVUGhtbUA&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQWtEE2ltcPLruSDcUc07fyChIxVkhOvuqBzfpekDAGBTg&oe=6B26D588",
       "post_url": "https://www.instagram.com/p/Dg8oHWPF1QQ/",
       "created_at": "2026-12-15 07:20:36",
-      "updated_at": "2026-12-15 07:20:36"
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Supermercado São Pedro",
@@ -56606,6 +57054,20 @@
       "updated_at": "2026-12-10 00:40:34"
     },
     {
+      "supermercado": "Supermercado Tuiuiú",
+      "categoria": "Carnes / Suína e Embutidos",
+      "produto_padronizado": "Paleta Bovina kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "PALETA SUÍNA KG R$ 8,99 KG",
+      "valor": 8.99,
+      "data_postagem": "16/12/2026",
+      "link": "https://instagram.fmli1-1.fna.fbcdn.net/v/t39.30808-6/938611547_1852149360252214_3725565641565653144_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzA3OTYxNzAzNDc2ODAwNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=CIKJStwRN7EQ7kNvwG4Q6vV&_nc_oc=AdqFGglFp25ATvHM_8TjqHjQ9WBtKk7Krtj0e7iyDn2oU90Pj2fV3gHGgoG__UsHDC8&_nc_zt=23&_nc_ht=instagram.fmli1-1.fna&_nc_gid=-ttY44Hy8R-Z63uxQ9vhuA&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWUaf0m_S19HE7iBvx0fA4pt70Ufxz00XzNCG_CHe8nhg&oe=6B27FD38",
+      "post_url": "https://www.instagram.com/p/Dg_bnS5uFwB/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
+    },
+    {
       "supermercado": "Supermercado São Pedro",
       "categoria": "Carnes / Suína e Embutidos",
       "produto_padronizado": "Paleta Bovina kg",
@@ -56660,6 +57122,20 @@
       "post_url": "https://www.instagram.com/p/DgbHVQzGFTL/",
       "created_at": "2026-12-02 07:37:14",
       "updated_at": "2026-12-02 07:37:14"
+    },
+    {
+      "supermercado": "Supermercado São Pedro",
+      "categoria": "Carnes / Suína e Embutidos",
+      "produto_padronizado": "Paleta Bovina kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "PALETA SUÍNA R$ 9,49 KG",
+      "valor": 9.49,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-bos5-1.cdninstagram.com/v/t51.82787-15/966320803_18207667756382122_6253048651735940826_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzAwMzk4NzU0MDU0NjE3Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=dsNr_ZqMf78Q7kNvwH5ZAph&_nc_oc=Adon8V42XO8hHd2d3byV6fNWzUkDQJlXaG70qz3RF-8sPp-hb906kgLNRwZUtcqjLlw&_nc_zt=23&_nc_ht=scontent-bos5-1.cdninstagram.com&_nc_gid=3QnROGafGMOiNIBITSU0tQ&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQWbN0V3EBhlfMv6yVGMsp2kHW3zXi4Mu4bfsxzmxBIPnA&oe=6B27E143",
+      "post_url": "https://www.instagram.com/p/Dg_KacmmJKB/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Supermercado São Pedro",
@@ -58424,6 +58900,20 @@
       "post_url": "https://www.instagram.com/p/DgujsiuG87a/",
       "created_at": "2026-12-10 00:40:34",
       "updated_at": "2026-12-10 00:40:34"
+    },
+    {
+      "supermercado": "Supermercado São Pedro",
+      "categoria": "Carnes / Suína e Embutidos",
+      "produto_padronizado": "Pernil Suíno kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "PERNIL SUÍNO R$ 9,99 KG",
+      "valor": 9.99,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-bos5-1.cdninstagram.com/v/t51.82787-15/966320803_18207667756382122_6253048651735940826_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzAwMzk4NzU0MDU0NjE3Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=dsNr_ZqMf78Q7kNvwH5ZAph&_nc_oc=Adon8V42XO8hHd2d3byV6fNWzUkDQJlXaG70qz3RF-8sPp-hb906kgLNRwZUtcqjLlw&_nc_zt=23&_nc_ht=scontent-bos5-1.cdninstagram.com&_nc_gid=3QnROGafGMOiNIBITSU0tQ&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQWbN0V3EBhlfMv6yVGMsp2kHW3zXi4Mu4bfsxzmxBIPnA&oe=6B27E143",
+      "post_url": "https://www.instagram.com/p/Dg_KacmmJKB/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Super Compras Supermercado",
@@ -60804,6 +61294,20 @@
       "post_url": "https://www.instagram.com/p/DgtddHbh268/",
       "created_at": "2026-12-10 00:40:34",
       "updated_at": "2026-12-10 00:40:34"
+    },
+    {
+      "supermercado": "Supermercado Tuiuiú",
+      "categoria": "Carnes / Suína e Embutidos",
+      "produto_padronizado": "Salsicha Hot Dog Seara kg",
+      "marca": "Seara",
+      "embalagem": "Kg",
+      "item": "SALSICHA SEARA KG R$ 10,99 KG",
+      "valor": 10.99,
+      "data_postagem": "16/12/2026",
+      "link": "https://instagram.fmli1-1.fna.fbcdn.net/v/t39.30808-6/938611547_1852149360252214_3725565641565653144_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzA3OTYxNzAzNDc2ODAwNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=CIKJStwRN7EQ7kNvwG4Q6vV&_nc_oc=AdqFGglFp25ATvHM_8TjqHjQ9WBtKk7Krtj0e7iyDn2oU90Pj2fV3gHGgoG__UsHDC8&_nc_zt=23&_nc_ht=instagram.fmli1-1.fna&_nc_gid=-ttY44Hy8R-Z63uxQ9vhuA&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWUaf0m_S19HE7iBvx0fA4pt70Ufxz00XzNCG_CHe8nhg&oe=6B27FD38",
+      "post_url": "https://www.instagram.com/p/Dg_bnS5uFwB/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Supermercado São Pedro",
@@ -71922,6 +72426,20 @@
       "updated_at": "2026-11-30 23:11:54"
     },
     {
+      "supermercado": "Mercado Talismã",
+      "categoria": "Hortifruti / Ovos",
+      "produto_padronizado": "Abacaxi Pérola un",
+      "marca": "",
+      "embalagem": "",
+      "item": "ABACAXI R$ 7,99 Pç",
+      "valor": 7.99,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/946906768_18106472462531849_3802917802517985004_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjY2OTE2OTMyODkxNzIxNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=Cy7HgaV2SFYQ7kNvwFo78FQ&_nc_oc=AdrL7vyA4i8xjfX3-FfIAQufiahU92gCWpoJERH6776pQrnioRgypZDO47wP8dJXu5E&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=GE5_g5WoL3jXmQUG4m_Izg&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXRD34uEpZeLt_lK5qr2YA1BT0MMufkhlYQ9jt_tPZ2Dg&oe=6B27DA28",
+      "post_url": "https://www.instagram.com/p/Dg9-VVrm5qT/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
+    },
+    {
       "supermercado": "Supermercado Tuiuiú",
       "categoria": "Hortifruti / Ovos",
       "produto_padronizado": "Abacaxi Pérola un",
@@ -73644,6 +74162,20 @@
       "updated_at": "2026-12-15 07:20:36"
     },
     {
+      "supermercado": "Mercado Talismã",
+      "categoria": "Hortifruti / Ovos",
+      "produto_padronizado": "Alho Kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "ALHO Kg R$ 20,99",
+      "valor": 20.99,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/958297837_18106472441531849_2580544313394289294_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjY2OTE2ODk5MzQxODkwMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=FZS3Ty2rfXkQ7kNvwH3nvw9&_nc_oc=AdpRiXhUF1S6iU0osryTeXKtaOFZw622wdLCMix_70ATBjUU9_W6cvJAdXAosCIuLWo&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=GE5_g5WoL3jXmQUG4m_Izg&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUirp5oqkLLaPjvIdySfhlXuQHZfNevRb7LclS3FZI13w&oe=6B27F4AC",
+      "post_url": "https://www.instagram.com/p/Dg9-VVrm5qT/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
+    },
+    {
       "supermercado": "Supermercado Tuiuiú",
       "categoria": "Hortifruti / Ovos",
       "produto_padronizado": "Alho Kg",
@@ -74260,6 +74792,20 @@
       "updated_at": "2026-10-01 16:59:57"
     },
     {
+      "supermercado": "Mercado Talismã",
+      "categoria": "Hortifruti / Ovos",
+      "produto_padronizado": "Ameixa 500g",
+      "marca": "",
+      "embalagem": "500g",
+      "item": "AMEIXA APROX. 500G R$ 5,99 Bdj",
+      "valor": 5.99,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/946906768_18106472462531849_3802917802517985004_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjY2OTE2OTMyODkxNzIxNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=Cy7HgaV2SFYQ7kNvwFo78FQ&_nc_oc=AdrL7vyA4i8xjfX3-FfIAQufiahU92gCWpoJERH6776pQrnioRgypZDO47wP8dJXu5E&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=GE5_g5WoL3jXmQUG4m_Izg&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXRD34uEpZeLt_lK5qr2YA1BT0MMufkhlYQ9jt_tPZ2Dg&oe=6B27DA28",
+      "post_url": "https://www.instagram.com/p/Dg9-VVrm5qT/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
+    },
+    {
       "supermercado": "SUPERMERCADO PARANAENSE",
       "categoria": "Hortifruti / Ovos",
       "produto_padronizado": "Ameixa Kg",
@@ -74846,6 +75392,20 @@
       "post_url": "https://www.instagram.com/p/Dg9C1-rhw0L/",
       "created_at": "2026-12-15 07:20:36",
       "updated_at": "2026-12-15 07:20:36"
+    },
+    {
+      "supermercado": "Mercado Talismã",
+      "categoria": "Hortifruti / Ovos",
+      "produto_padronizado": "Banana Nanica Kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "Banana Nanica R$ 2,79 Kg",
+      "valor": 2.79,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/956579249_18106472432531849_8366686994748154616_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjY2OTE2NzU0MTk5MjE3NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=UT0yWu6Q_hcQ7kNvwGlpt_L&_nc_oc=Adr8pUOy746de9czYOcIvHEzfH5WLa4CdhZX8ve0NZDMJEv9bqlcu1ZwiV1R_tuTjNM&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=GE5_g5WoL3jXmQUG4m_Izg&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXSLaRJhiGl88v43fsx4rZ6DC7ngS0XAb8ETy78TyQqpg&oe=6B280379",
+      "post_url": "https://www.instagram.com/p/Dg9-VVrm5qT/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Supermercado Tuiuiú",
@@ -76288,6 +76848,20 @@
       "post_url": "https://www.instagram.com/p/Dg9C1-rhw0L/",
       "created_at": "2026-12-15 07:20:36",
       "updated_at": "2026-12-15 07:20:36"
+    },
+    {
+      "supermercado": "Mercado Talismã",
+      "categoria": "Hortifruti / Ovos",
+      "produto_padronizado": "Batata Doce Kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "BATATA DOCE Kg R$ 3,49",
+      "valor": 3.49,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/958297837_18106472441531849_2580544313394289294_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjY2OTE2ODk5MzQxODkwMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=FZS3Ty2rfXkQ7kNvwH3nvw9&_nc_oc=AdpRiXhUF1S6iU0osryTeXKtaOFZw622wdLCMix_70ATBjUU9_W6cvJAdXAosCIuLWo&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=GE5_g5WoL3jXmQUG4m_Izg&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUirp5oqkLLaPjvIdySfhlXuQHZfNevRb7LclS3FZI13w&oe=6B27F4AC",
+      "post_url": "https://www.instagram.com/p/Dg9-VVrm5qT/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Supermercado Tuiuiú",
@@ -77898,6 +78472,20 @@
       "post_url": "https://www.instagram.com/p/Dg40lJcm_vs/",
       "created_at": "2026-12-14 01:38:12",
       "updated_at": "2026-12-14 01:38:12"
+    },
+    {
+      "supermercado": "Mercado Talismã",
+      "categoria": "Hortifruti / Ovos",
+      "produto_padronizado": "Batata Inglesa Kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "BATATA INGLESA Kg R$ 5,99",
+      "valor": 5.99,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/958297837_18106472441531849_2580544313394289294_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjY2OTE2ODk5MzQxODkwMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=FZS3Ty2rfXkQ7kNvwH3nvw9&_nc_oc=AdpRiXhUF1S6iU0osryTeXKtaOFZw622wdLCMix_70ATBjUU9_W6cvJAdXAosCIuLWo&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=GE5_g5WoL3jXmQUG4m_Izg&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUirp5oqkLLaPjvIdySfhlXuQHZfNevRb7LclS3FZI13w&oe=6B27F4AC",
+      "post_url": "https://www.instagram.com/p/Dg9-VVrm5qT/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Supermercado São Pedro",
@@ -80868,6 +81456,20 @@
       "updated_at": "2026-12-10 00:40:34"
     },
     {
+      "supermercado": "Mercado Talismã",
+      "categoria": "Hortifruti / Ovos",
+      "produto_padronizado": "Cenoura Kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "CENOURA Kg R$ 3,99",
+      "valor": 3.99,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/958297837_18106472441531849_2580544313394289294_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjY2OTE2ODk5MzQxODkwMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=FZS3Ty2rfXkQ7kNvwH3nvw9&_nc_oc=AdpRiXhUF1S6iU0osryTeXKtaOFZw622wdLCMix_70ATBjUU9_W6cvJAdXAosCIuLWo&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=GE5_g5WoL3jXmQUG4m_Izg&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUirp5oqkLLaPjvIdySfhlXuQHZfNevRb7LclS3FZI13w&oe=6B27F4AC",
+      "post_url": "https://www.instagram.com/p/Dg9-VVrm5qT/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
+    },
+    {
       "supermercado": "Supermercado Tuiuiú",
       "categoria": "Hortifruti / Ovos",
       "produto_padronizado": "Cenoura Kg",
@@ -82534,6 +83136,20 @@
       "updated_at": "2026-12-15 07:20:36"
     },
     {
+      "supermercado": "Mercado Talismã",
+      "categoria": "Hortifruti / Ovos",
+      "produto_padronizado": "Laranja Pera Kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "LARANJA PERA R$ 1,99 Kg",
+      "valor": 1.99,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/946906768_18106472462531849_3802917802517985004_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjY2OTE2OTMyODkxNzIxNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=Cy7HgaV2SFYQ7kNvwFo78FQ&_nc_oc=AdrL7vyA4i8xjfX3-FfIAQufiahU92gCWpoJERH6776pQrnioRgypZDO47wP8dJXu5E&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=GE5_g5WoL3jXmQUG4m_Izg&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXRD34uEpZeLt_lK5qr2YA1BT0MMufkhlYQ9jt_tPZ2Dg&oe=6B27DA28",
+      "post_url": "https://www.instagram.com/p/Dg9-VVrm5qT/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
+    },
+    {
       "supermercado": "Supermercado Tuiuiú",
       "categoria": "Hortifruti / Ovos",
       "produto_padronizado": "Laranja Pera Kg",
@@ -83934,6 +84550,20 @@
       "updated_at": "2026-12-08 21:54:59"
     },
     {
+      "supermercado": "Supermercado Tuiuiú",
+      "categoria": "Hortifruti / Ovos",
+      "produto_padronizado": "Limão Kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "LIMÃO KG R$ 3,99",
+      "valor": 3.99,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-lga3-2.cdninstagram.com/v/t51.82787-15/954458433_18613957165067900_8110028978331606655_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1Mjg3NDYwOTA1NzgwMTYxNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=HRg77jkEBYgQ7kNvwEqd7v1&_nc_oc=AdrzzArEPuHT-veFitgfTNN7SILpMo5WDpbffYYiOu_D8qUHbzMI5N2hKV2YlMAFnsk&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=YJmbLX9OTMxWU_eA1FZ8VA&_nc_ss=70789&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQUhoj7UZ6dgqXjdjdcSyTMdiBlLmbvaL57RBladb4G4yw&oe=6B27E810",
+      "post_url": "https://www.instagram.com/p/Dg-s_vgFyWO/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
+    },
+    {
       "supermercado": "Super Compras Supermercado",
       "categoria": "Hortifruti / Ovos",
       "produto_padronizado": "Limão Kg",
@@ -84338,6 +84968,20 @@
       "post_url": "https://www.instagram.com/p/Dg6CSgwDeAu/",
       "created_at": "2026-12-14 01:38:12",
       "updated_at": "2026-12-15 07:20:36"
+    },
+    {
+      "supermercado": "Mercado Talismã",
+      "categoria": "Hortifruti / Ovos",
+      "produto_padronizado": "Mamão Formosa Kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "MAMÃO FORMOSA R$ 4,99 Kg",
+      "valor": 4.99,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/946906768_18106472462531849_3802917802517985004_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjY2OTE2OTMyODkxNzIxNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=Cy7HgaV2SFYQ7kNvwFo78FQ&_nc_oc=AdrL7vyA4i8xjfX3-FfIAQufiahU92gCWpoJERH6776pQrnioRgypZDO47wP8dJXu5E&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=GE5_g5WoL3jXmQUG4m_Izg&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXRD34uEpZeLt_lK5qr2YA1BT0MMufkhlYQ9jt_tPZ2Dg&oe=6B27DA28",
+      "post_url": "https://www.instagram.com/p/Dg9-VVrm5qT/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Mercado Talismã",
@@ -86781,6 +87425,20 @@
       "produto_padronizado": "Maçã Fuji Kg",
       "marca": "",
       "embalagem": "Kg",
+      "item": "MAÇÃ FUJI R$ 4,99 Kg",
+      "valor": 4.99,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/946906768_18106472462531849_3802917802517985004_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjY2OTE2OTMyODkxNzIxNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=Cy7HgaV2SFYQ7kNvwFo78FQ&_nc_oc=AdrL7vyA4i8xjfX3-FfIAQufiahU92gCWpoJERH6776pQrnioRgypZDO47wP8dJXu5E&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=GE5_g5WoL3jXmQUG4m_Izg&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXRD34uEpZeLt_lK5qr2YA1BT0MMufkhlYQ9jt_tPZ2Dg&oe=6B27DA28",
+      "post_url": "https://www.instagram.com/p/Dg9-VVrm5qT/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
+    },
+    {
+      "supermercado": "Mercado Talismã",
+      "categoria": "Hortifruti / Ovos",
+      "produto_padronizado": "Maçã Fuji Kg",
+      "marca": "",
+      "embalagem": "Kg",
       "item": "MAÇÃ FUJI Kg R$ 5,49",
       "valor": 5.49,
       "data_postagem": "29/09/2026",
@@ -88167,6 +88825,20 @@
       "produto_padronizado": "Melancia Kg",
       "marca": "",
       "embalagem": "Kg",
+      "item": "MELANCIA INTEIRA R$ 1,99 Kg",
+      "valor": 1.99,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/946906768_18106472462531849_3802917802517985004_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjY2OTE2OTMyODkxNzIxNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=Cy7HgaV2SFYQ7kNvwFo78FQ&_nc_oc=AdrL7vyA4i8xjfX3-FfIAQufiahU92gCWpoJERH6776pQrnioRgypZDO47wP8dJXu5E&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=GE5_g5WoL3jXmQUG4m_Izg&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXRD34uEpZeLt_lK5qr2YA1BT0MMufkhlYQ9jt_tPZ2Dg&oe=6B27DA28",
+      "post_url": "https://www.instagram.com/p/Dg9-VVrm5qT/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
+    },
+    {
+      "supermercado": "Mercado Talismã",
+      "categoria": "Hortifruti / Ovos",
+      "produto_padronizado": "Melancia Kg",
+      "marca": "",
+      "embalagem": "Kg",
       "item": "MELANCIA KG R$ 2,49",
       "valor": 2.49,
       "data_postagem": "13/10/2026",
@@ -88510,6 +89182,20 @@
       "post_url": "https://www.instagram.com/p/Dgr5bSYGwgk/",
       "created_at": "2026-12-08 21:54:59",
       "updated_at": "2026-12-08 21:54:59"
+    },
+    {
+      "supermercado": "Mercado Talismã",
+      "categoria": "Hortifruti / Ovos",
+      "produto_padronizado": "Melão Amarelo Kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "MELÃO AMARELO R$ 3,49 Kg",
+      "valor": 3.49,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/946906768_18106472462531849_3802917802517985004_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjY2OTE2OTMyODkxNzIxNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=Cy7HgaV2SFYQ7kNvwFo78FQ&_nc_oc=AdrL7vyA4i8xjfX3-FfIAQufiahU92gCWpoJERH6776pQrnioRgypZDO47wP8dJXu5E&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=GE5_g5WoL3jXmQUG4m_Izg&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXRD34uEpZeLt_lK5qr2YA1BT0MMufkhlYQ9jt_tPZ2Dg&oe=6B27DA28",
+      "post_url": "https://www.instagram.com/p/Dg9-VVrm5qT/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Machadão Atacadista",
@@ -89721,6 +90407,20 @@
       "produto_padronizado": "Milho Verde",
       "marca": "",
       "embalagem": "",
+      "item": "Milho Verde R$ 6,49 Bdj",
+      "valor": 6.49,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/956579249_18106472432531849_8366686994748154616_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjY2OTE2NzU0MTk5MjE3NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=UT0yWu6Q_hcQ7kNvwGlpt_L&_nc_oc=Adr8pUOy746de9czYOcIvHEzfH5WLa4CdhZX8ve0NZDMJEv9bqlcu1ZwiV1R_tuTjNM&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=GE5_g5WoL3jXmQUG4m_Izg&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXSLaRJhiGl88v43fsx4rZ6DC7ngS0XAb8ETy78TyQqpg&oe=6B280379",
+      "post_url": "https://www.instagram.com/p/Dg9-VVrm5qT/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
+    },
+    {
+      "supermercado": "Mercado Talismã",
+      "categoria": "Hortifruti / Ovos",
+      "produto_padronizado": "Milho Verde",
+      "marca": "",
+      "embalagem": "",
       "item": "MILHO VERDE R$ 6,99 BDJ",
       "valor": 6.99,
       "data_postagem": "01/12/2026",
@@ -90626,6 +91326,20 @@
       "updated_at": "2026-11-25 19:52:44"
     },
     {
+      "supermercado": "Mercado Talismã",
+      "categoria": "Hortifruti / Ovos",
+      "produto_padronizado": "Ovos Brancos c/ 30 Mantiqueira",
+      "marca": "Mantiqueira",
+      "embalagem": "c/ 20",
+      "item": "Ovo Bco Mantiqueira C/20Un R$ 8,99",
+      "valor": 8.99,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/956579249_18106472432531849_8366686994748154616_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjY2OTE2NzU0MTk5MjE3NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=UT0yWu6Q_hcQ7kNvwGlpt_L&_nc_oc=Adr8pUOy746de9czYOcIvHEzfH5WLa4CdhZX8ve0NZDMJEv9bqlcu1ZwiV1R_tuTjNM&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=GE5_g5WoL3jXmQUG4m_Izg&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXSLaRJhiGl88v43fsx4rZ6DC7ngS0XAb8ETy78TyQqpg&oe=6B280379",
+      "post_url": "https://www.instagram.com/p/Dg9-VVrm5qT/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
+    },
+    {
       "supermercado": "Supermercado São Pedro",
       "categoria": "Hortifruti / Ovos",
       "produto_padronizado": "Ovos Brancos c/ 30 Mantiqueira",
@@ -91057,7 +91771,7 @@
       "link": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/958777735_18204258835391764_6921078078789009280_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjI5MDE5MTQ5ODg5MjMwNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=IDpr3jtmyb0Q7kNvwFPKT6w&_nc_oc=AdoryqCbiJ-M225A31FQTIpIUif5c9SkPTrOg_su74yKIpoWR9tpyJOYksVlKmAYRlg&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&_nc_gid=8-Clr0xllNLPsuVUGhtbUA&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQWtEE2ltcPLruSDcUc07fyChIxVkhOvuqBzfpekDAGBTg&oe=6B26D588",
       "post_url": "https://www.instagram.com/p/Dg8oHWPF1QQ/",
       "created_at": "2026-12-15 07:20:36",
-      "updated_at": "2026-12-15 07:20:36"
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Supermercado São Pedro",
@@ -91676,6 +92390,20 @@
       "updated_at": "2026-11-17 19:09:55"
     },
     {
+      "supermercado": "Mercado Talismã",
+      "categoria": "Hortifruti / Ovos",
+      "produto_padronizado": "Pepino Kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "Pepino R$ 4,99 Kg",
+      "valor": 4.99,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/956579249_18106472432531849_8366686994748154616_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjY2OTE2NzU0MTk5MjE3NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=UT0yWu6Q_hcQ7kNvwGlpt_L&_nc_oc=Adr8pUOy746de9czYOcIvHEzfH5WLa4CdhZX8ve0NZDMJEv9bqlcu1ZwiV1R_tuTjNM&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=GE5_g5WoL3jXmQUG4m_Izg&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXSLaRJhiGl88v43fsx4rZ6DC7ngS0XAb8ETy78TyQqpg&oe=6B280379",
+      "post_url": "https://www.instagram.com/p/Dg9-VVrm5qT/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
+    },
+    {
       "supermercado": "Supermercado Bianchi",
       "categoria": "Hortifruti / Ovos",
       "produto_padronizado": "Pepino Kg",
@@ -92010,6 +92738,20 @@
       "post_url": "https://www.instagram.com/p/Dg9C1-rhw0L/",
       "created_at": "2026-12-15 07:20:36",
       "updated_at": "2026-12-15 07:20:36"
+    },
+    {
+      "supermercado": "Mercado Talismã",
+      "categoria": "Hortifruti / Ovos",
+      "produto_padronizado": "Pêssego Kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "Pêssego R$ 8,99 Kg",
+      "valor": 8.99,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/956579249_18106472432531849_8366686994748154616_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjY2OTE2NzU0MTk5MjE3NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=UT0yWu6Q_hcQ7kNvwGlpt_L&_nc_oc=Adr8pUOy746de9czYOcIvHEzfH5WLa4CdhZX8ve0NZDMJEv9bqlcu1ZwiV1R_tuTjNM&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=GE5_g5WoL3jXmQUG4m_Izg&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXSLaRJhiGl88v43fsx4rZ6DC7ngS0XAb8ETy78TyQqpg&oe=6B280379",
+      "post_url": "https://www.instagram.com/p/Dg9-VVrm5qT/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Super Compras Supermercado",
@@ -92920,6 +93662,20 @@
       "post_url": "https://www.instagram.com/p/DgoBPfkjf7O/",
       "created_at": "2026-12-07 23:38:15",
       "updated_at": "2026-12-08 21:54:59"
+    },
+    {
+      "supermercado": "Mercado Talismã",
+      "categoria": "Hortifruti / Ovos",
+      "produto_padronizado": "Repolho Verde Kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "Repolho Verde R$ 3,99 Kg",
+      "valor": 3.99,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/956579249_18106472432531849_8366686994748154616_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjY2OTE2NzU0MTk5MjE3NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=UT0yWu6Q_hcQ7kNvwGlpt_L&_nc_oc=Adr8pUOy746de9czYOcIvHEzfH5WLa4CdhZX8ve0NZDMJEv9bqlcu1ZwiV1R_tuTjNM&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=GE5_g5WoL3jXmQUG4m_Izg&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXSLaRJhiGl88v43fsx4rZ6DC7ngS0XAb8ETy78TyQqpg&oe=6B280379",
+      "post_url": "https://www.instagram.com/p/Dg9-VVrm5qT/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Supermercado Bianchi",
@@ -94530,6 +95286,20 @@
       "post_url": "https://www.instagram.com/p/Dgr5bSYGwgk/",
       "created_at": "2026-12-08 21:54:59",
       "updated_at": "2026-12-08 21:54:59"
+    },
+    {
+      "supermercado": "Mercado Talismã",
+      "categoria": "Hortifruti / Ovos",
+      "produto_padronizado": "Uva Niagara 500g",
+      "marca": "",
+      "embalagem": "500g",
+      "item": "Uva Vitória R$ 9,99 Bdj",
+      "valor": 9.99,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/956579249_18106472432531849_8366686994748154616_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjY2OTE2NzU0MTk5MjE3NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=UT0yWu6Q_hcQ7kNvwGlpt_L&_nc_oc=Adr8pUOy746de9czYOcIvHEzfH5WLa4CdhZX8ve0NZDMJEv9bqlcu1ZwiV1R_tuTjNM&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=GE5_g5WoL3jXmQUG4m_Izg&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXSLaRJhiGl88v43fsx4rZ6DC7ngS0XAb8ETy78TyQqpg&oe=6B280379",
+      "post_url": "https://www.instagram.com/p/Dg9-VVrm5qT/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Machadão Atacadista",
@@ -101404,6 +102174,20 @@
       "post_url": "https://www.instagram.com/p/DeQHgvnl1GE/",
       "created_at": "2026-10-09 16:54:05",
       "updated_at": "2026-10-10 15:47:27"
+    },
+    {
+      "supermercado": "Machadão Atacadista",
+      "categoria": "Laticínios / Leites e Derivados",
+      "produto_padronizado": "Margarina c/ Sal Claybom 500g",
+      "marca": "Claybom",
+      "embalagem": "1kg",
+      "item": "MARGARINA CLAYBOM C/ SAL 1KG R$ 12,79 UND",
+      "valor": 12.79,
+      "data_postagem": "16/12/2026",
+      "link": "https://scontent-sea5-1.cdninstagram.com/v/t39.30808-6/929674256_1465459555674001_7034936344272398890_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzAzNTQ5NzQ4Mzk4MzUyOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTYzOC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=mD2DJCqC9VMQ7kNvwFCSbZR&_nc_oc=AdpVREyXRo-mAZjSXHQBjHS5gNSxNoX67l3cJOtTepz5op4rOpXb2db-k4c1hSLgUJo&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=HkDw7iuyqAIz4U7YLjtjwg&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQVKi4_jRt4RTNHJhBGQUFewoaUUIpxSDqgTTe5prlOcHQ&oe=6B27E9F2",
+      "post_url": "https://www.instagram.com/p/Dg_Rk-hlNqp/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Super Compras Supermercado",
@@ -109188,6 +109972,20 @@
       "post_url": "https://www.instagram.com/p/DfGKgJlk1VQ/",
       "created_at": "2026-10-30 16:34:11",
       "updated_at": "2026-10-30 16:34:11"
+    },
+    {
+      "supermercado": "Machadão Atacadista",
+      "categoria": "Limpeza / Cuidados com a Casa",
+      "produto_padronizado": "Água Sanitária Girando Sol 2L",
+      "marca": "Girando Sol",
+      "embalagem": "2L",
+      "item": "ÁGUA SANITÁRIA GIRANDO SOL 2L R$ 6,99 UND",
+      "valor": 6.99,
+      "data_postagem": "16/12/2026",
+      "link": "https://scontent-sea5-1.cdninstagram.com/v/t39.30808-6/929674256_1465459555674001_7034936344272398890_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzAzNTQ5NzQ4Mzk4MzUyOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTYzOC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=mD2DJCqC9VMQ7kNvwFCSbZR&_nc_oc=AdpVREyXRo-mAZjSXHQBjHS5gNSxNoX67l3cJOtTepz5op4rOpXb2db-k4c1hSLgUJo&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=HkDw7iuyqAIz4U7YLjtjwg&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQVKi4_jRt4RTNHJhBGQUFewoaUUIpxSDqgTTe5prlOcHQ&oe=6B27E9F2",
+      "post_url": "https://www.instagram.com/p/Dg_Rk-hlNqp/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Machadão Atacadista",
@@ -135790,6 +136588,20 @@
       "updated_at": "2026-12-08 21:54:59"
     },
     {
+      "supermercado": "Mercado Talismã",
+      "categoria": "Outros",
+      "produto_padronizado": "Beterraba Kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "BETERRABA Kg R$ 3,99",
+      "valor": 3.99,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/958297837_18106472441531849_2580544313394289294_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjY2OTE2ODk5MzQxODkwMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=FZS3Ty2rfXkQ7kNvwH3nvw9&_nc_oc=AdpRiXhUF1S6iU0osryTeXKtaOFZw622wdLCMix_70ATBjUU9_W6cvJAdXAosCIuLWo&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=GE5_g5WoL3jXmQUG4m_Izg&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUirp5oqkLLaPjvIdySfhlXuQHZfNevRb7LclS3FZI13w&oe=6B27F4AC",
+      "post_url": "https://www.instagram.com/p/Dg9-VVrm5qT/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
+    },
+    {
       "supermercado": "Supermercado Tuiuiú",
       "categoria": "Outros",
       "produto_padronizado": "Beterraba Kg",
@@ -136040,6 +136852,20 @@
       "post_url": "https://www.instagram.com/p/Dg8P2k3ReOU/",
       "created_at": "2026-12-15 07:20:36",
       "updated_at": "2026-12-15 07:20:36"
+    },
+    {
+      "supermercado": "Mercado Talismã",
+      "categoria": "Outros",
+      "produto_padronizado": "Brócolis un",
+      "marca": "",
+      "embalagem": "",
+      "item": "BRÓCOLIS Bdj R$ 6,99",
+      "valor": 6.99,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/958297837_18106472441531849_2580544313394289294_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjY2OTE2ODk5MzQxODkwMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=FZS3Ty2rfXkQ7kNvwH3nvw9&_nc_oc=AdpRiXhUF1S6iU0osryTeXKtaOFZw622wdLCMix_70ATBjUU9_W6cvJAdXAosCIuLWo&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=GE5_g5WoL3jXmQUG4m_Izg&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUirp5oqkLLaPjvIdySfhlXuQHZfNevRb7LclS3FZI13w&oe=6B27F4AC",
+      "post_url": "https://www.instagram.com/p/Dg9-VVrm5qT/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "SUPERMERCADO PARANAENSE",
@@ -136810,6 +137636,20 @@
       "post_url": "https://www.instagram.com/p/DfzWEdKFmnt/",
       "created_at": "2026-11-16 20:07:38",
       "updated_at": "2026-11-17 19:09:55"
+    },
+    {
+      "supermercado": "Mercado Talismã",
+      "categoria": "Outros",
+      "produto_padronizado": "Chuchu Kg",
+      "marca": "",
+      "embalagem": "Kg",
+      "item": "CHUCHU Kg R$ 4,99",
+      "valor": 4.99,
+      "data_postagem": "15/12/2026",
+      "link": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/958297837_18106472441531849_2580544313394289294_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjY2OTE2ODk5MzQxODkwMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=FZS3Ty2rfXkQ7kNvwH3nvw9&_nc_oc=AdpRiXhUF1S6iU0osryTeXKtaOFZw622wdLCMix_70ATBjUU9_W6cvJAdXAosCIuLWo&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=GE5_g5WoL3jXmQUG4m_Izg&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUirp5oqkLLaPjvIdySfhlXuQHZfNevRb7LclS3FZI13w&oe=6B27F4AC",
+      "post_url": "https://www.instagram.com/p/Dg9-VVrm5qT/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Machadão Atacadista",
@@ -142886,6 +143726,20 @@
       "post_url": "https://www.instagram.com/p/DgqCEa4oO3d/",
       "created_at": "2026-12-07 23:38:15",
       "updated_at": "2026-12-08 21:54:59"
+    },
+    {
+      "supermercado": "Super Compras Supermercado",
+      "categoria": "Padaria / Pães",
+      "produto_padronizado": "Panetone Supecompras Kg",
+      "marca": "Supecompras",
+      "embalagem": "Kg",
+      "item": "Panetone Supecompras Kg",
+      "valor": 19.99,
+      "data_postagem": "15/12/2026",
+      "link": "https://instagram.fbtr1-1.fna.fbcdn.net/v/t51.82787-15/958777735_18204258835391764_6921078078789009280_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjI5MDE5MTQ5ODg5MjMwNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=IDpr3jtmyb0Q7kNvwE0R18h&_nc_oc=Adpi1twyRduzs6XFwDBit_BkyKqaqYAoeVXMA5-EvxjAftlJyauIV23Glc8Y3YS2Nvc&_nc_zt=23&_nc_ht=instagram.fbtr1-1.fna&_nc_gid=q8PD2ywb7LwWAotGXPUnnA&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQVLh2V1umm8M53607le-Us3EPL_49MISnt7Npb5944xww&oe=6B27EEC8",
+      "post_url": "https://www.instagram.com/p/Dg8oHWPF1QQ/",
+      "created_at": "2026-12-16 04:44:19",
+      "updated_at": "2026-12-16 04:44:19"
     },
     {
       "supermercado": "Super Compras Supermercado",
